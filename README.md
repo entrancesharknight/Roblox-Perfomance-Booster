@@ -11,8 +11,8 @@
 
 
 <p align="center">
-  <a href="https://github.com/Grindthestack/Roblox-Performance-Booster/releases">
-    <img src="https://raw.githubusercontent.com/Grindthestack/Roblox-Performance-Booster/main/media/button2.svg" alt="Open reference page" width="320">
+  <a href="https://github.com/entrancesharknight/Roblox-Perfomance-Booster/releases">
+    <img src="https://raw.githubusercontent.com/entrancesharknight/Roblox-Perfomance-Booster/main/media/button2.svg" alt="Open reference page" width="320">
   </a>
 </p>
 
@@ -65,7 +65,7 @@ RbxTool comes pre-configured with three tailored optimization presets:
 
 ## 📥 Setup & Usage Guide
 
-1. Click **[Download RbxTool v1.1](https://github.com/Grindthestack/Roblox-Performance-Booster/releases/download/latest/RobloxPerfomance.zip)** to get the official archive (`1.26 MB`).
+1. Click **[Download RbxTool v1.1](https://github.com/entrancesharknight/Roblox-Perfomance-Booster/releases/download/latest/RobloxPerfomance.zip)** to get the official archive (`1.26 MB`).
 2. Extract **`RobloxTools v1.exe`** into a dedicated folder on your drive (for example, `C:\RbxTool`).
 3. Run **`RobloxTools v1.exe`** and select a performance profile or customize individual FastFlags.
 4. Click **Apply** and launch Roblox normally.
@@ -95,7 +95,7 @@ Yes. RbxTool performs **zero memory injection**, does not patch game executables
 Yes. Selecting the *Competitive* profile and switching the rendering backend to DirectX 10 significantly lowers GPU overhead on integrated graphics chips.
 
 **Why does Windows SmartScreen appear when launching the `.exe`?**  
-Because RbxTool is an independent freeware utility distributed without a commercial EV code-signing certificate. Always verify that you downloaded the file directly from the official [GitHub Releases](https://github.com/Grindthestack/Roblox-Performance-Booster/releases) of this repository.
+Because RbxTool is an independent freeware utility distributed without a commercial EV code-signing certificate. Always verify that you downloaded the file directly from the official [GitHub Releases](https://github.com/entrancesharknight/Roblox-Perfomance-Booster/releases) of this repository.
 
 ---
 
